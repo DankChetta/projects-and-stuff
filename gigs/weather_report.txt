@@ -1,0 +1,5 @@
+city: Chennai
+temperature: 29.56
+description: mist
+humidity: 88
+wind_speed: 4.92
